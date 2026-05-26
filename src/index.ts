@@ -25,6 +25,7 @@ import cheques       from './routes/cheques';
 import tesoreria     from './routes/tesoreria';
 import importaciones from './routes/importaciones';
 import auditoria     from './routes/auditoria';
+import pedidos       from './routes/pedidos';
 import novedadesFiscales from './routes/novedades-fiscales';
 import dux          from './routes/dux';
 
@@ -80,6 +81,7 @@ app.use('/api/erp/importaciones', requireAuth, importaciones);
 app.use('/api/erp/auditoria',     requireAuth, auditoria);
 app.use('/api/erp/novedades-fiscales', requireAuth, novedadesFiscales);
 app.use('/api/erp/dux',           requireAuth, dux);
+app.use('/api/erp/pedidos',        requireAuth, pedidos);
 
 // ── Error handler ─────────────────────────────────────────────
 app.use((err: Error, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
